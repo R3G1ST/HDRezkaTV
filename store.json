@@ -1,0 +1,8 @@
+{
+  "name": "HDrezka TV",
+  "tagline": "Клиент HDrezka для Android TV: фильмы, сериалы, стриминги и продолжение просмотра",
+  "description": "Клиент HDrezka для Android TV: фильмы, сериалы, стриминги, продолжение просмотра и синхронизация прогресса между устройствами.",
+  "category": "media",
+  "icon": "app/src/main/res/drawable-nodpi/ic_launcher.png",
+  "screenshots": ["docs/assets/home.png", "docs/assets/details.png", "docs/assets/player.png"]
+}
